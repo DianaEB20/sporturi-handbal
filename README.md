@@ -65,3 +65,18 @@ Rezultat:
 
 ### Docker
 ![Docker](doc/screenshots/docker.png)
+
+## Concluzii
+
+- **Dezvoltare modulară:** aplicație Flask cu separarea datelor și logicii în fișiere dedicate.
+- **Portabilitate:** Docker asigură rularea consistentă indiferent de mediu.
+- **Automatizare:** Jenkins poate automatiza testarea și deploy-ul aplicației.
+- **Asigurarea calității:** pytest și pylint sunt utilizate pentru verificarea codului.
+
+## Bibliografie
+
+- https://flask.palletsprojects.com/
+- https://docs.docker.com/
+- https://www.jenkins.io/doc/
+- https://docs.pytest.org/
+- https://pylint.readthedocs.io/
